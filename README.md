@@ -317,6 +317,7 @@ My Coding Journey
 | [0224-basic-calculator](https://github.com/anupama-algo/LeetCode-Solutions/tree/master/0224-basic-calculator) |
 | [0231-power-of-two](https://github.com/anupama-algo/LeetCode-Solutions/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/anupama-algo/LeetCode-Solutions/tree/main/0268-missing-number/) | Easy |
+| [0292-nim-game](https://github.com/anupama-algo/LeetCode-Solutions/tree/main/0292-nim-game/) | Easy |
 | [0342-power-of-four](https://github.com/anupama-algo/LeetCode-Solutions/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/anupama-algo/LeetCode-Solutions/tree/master/0367-valid-perfect-square) |
 | [0371-sum-of-two-integers](https://github.com/anupama-algo/LeetCode-Solutions/tree/main/0371-sum-of-two-integers/) | Medium |
@@ -1415,4 +1416,24 @@ My Coding Journey
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0164-maximum-gap](https://github.com/anupama-algo/LeetCode-Solutions/tree/master/0164-maximum-gap) |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0292-nim-game](https://github.com/anupama-algo/LeetCode-Solutions/tree/main/0292-nim-game/) | Easy |
+## Minimax
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0292-nim-game](https://github.com/anupama-algo/LeetCode-Solutions/tree/main/0292-nim-game/) | Easy |
+## Game Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0292-nim-game](https://github.com/anupama-algo/LeetCode-Solutions/tree/main/0292-nim-game/) | Easy |
+## Nim Game
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0292-nim-game](https://github.com/anupama-algo/LeetCode-Solutions/tree/main/0292-nim-game/) | Easy |
+## Impartial Game
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0292-nim-game](https://github.com/anupama-algo/LeetCode-Solutions/tree/main/0292-nim-game/) | Easy |
 <!---LeetCode Topics End-->
