@@ -316,6 +316,7 @@ My Coding Journey
 | [0202-happy-number](https://github.com/anupama-algo/LeetCode-Solutions/tree/main/0202-happy-number/) | Easy |
 | [0224-basic-calculator](https://github.com/anupama-algo/LeetCode-Solutions/tree/master/0224-basic-calculator) |
 | [0231-power-of-two](https://github.com/anupama-algo/LeetCode-Solutions/tree/master/0231-power-of-two) |
+| [0258-add-digits](https://github.com/anupama-algo/LeetCode-Solutions/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/anupama-algo/LeetCode-Solutions/tree/main/0268-missing-number/) | Easy |
 | [0292-nim-game](https://github.com/anupama-algo/LeetCode-Solutions/tree/main/0292-nim-game/) | Easy |
 | [0342-power-of-four](https://github.com/anupama-algo/LeetCode-Solutions/tree/master/0342-power-of-four) |
@@ -910,6 +911,7 @@ My Coding Journey
 | [0054-spiral-matrix](https://github.com/anupama-algo/LeetCode-Solutions/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/anupama-algo/LeetCode-Solutions/tree/main/0059-spiral-matrix-ii/) | Medium |
 | [0067-add-binary](https://github.com/anupama-algo/LeetCode-Solutions/tree/main/0067-add-binary/) | Easy |
+| [0258-add-digits](https://github.com/anupama-algo/LeetCode-Solutions/tree/master/0258-add-digits) |
 | [0566-reshape-the-matrix](https://github.com/anupama-algo/LeetCode-Solutions/tree/main/0566-reshape-the-matrix/) | Easy |
 | [0735-asteroid-collision](https://github.com/anupama-algo/LeetCode-Solutions/tree/main/0735-asteroid-collision/) | Medium |
 | [0832-flipping-an-image](https://github.com/anupama-algo/LeetCode-Solutions/tree/main/0832-flipping-an-image/) | Easy |
@@ -1449,4 +1451,8 @@ My Coding Journey
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/anupama-algo/LeetCode-Solutions/tree/main/0292-nim-game/) | Easy |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/anupama-algo/LeetCode-Solutions/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
