@@ -1,4 +1,4 @@
-<h2><a href="https://leetcode.com/problems/modify-columns">2884. Modify Columns</a></h2><h3>Easy</h3><hr><pre>
+<h2><a href="https://leetcode.com/problems/modify-columns">3067. Modify Columns</a></h2><h3>Easy</h3><hr><pre>
 DataFrame <code>employees</code>
 +-------------+--------+
 | Column Name | Type   |
