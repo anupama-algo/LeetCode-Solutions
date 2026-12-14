@@ -1,4 +1,4 @@
-<h2><a href="https://leetcode.com/problems/reshape-data-pivot">2889. Reshape Data: Pivot</a></h2><h3>Easy</h3><hr><pre>
+<h2><a href="https://leetcode.com/problems/reshape-data-pivot">3072. Reshape Data: Pivot</a></h2><h3>Easy</h3><hr><pre>
 DataFrame <code>weather</code>
 +-------------+--------+
 | Column Name | Type   |
