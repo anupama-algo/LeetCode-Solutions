@@ -86,6 +86,7 @@ My Coding Journey
 | [0268-missing-number](https://github.com/anupama-algo/LeetCode-Solutions/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/anupama-algo/LeetCode-Solutions/tree/main/0283-move-zeroes/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/anupama-algo/LeetCode-Solutions/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [0300-longest-increasing-subsequence](https://github.com/anupama-algo/LeetCode-Solutions/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0318-maximum-product-of-word-lengths](https://github.com/anupama-algo/LeetCode-Solutions/tree/main/0318-maximum-product-of-word-lengths/) | Medium |
 | [0321-create-maximum-number](https://github.com/anupama-algo/LeetCode-Solutions/tree/master/0321-create-maximum-number) |
 | [0334-increasing-triplet-subsequence](https://github.com/anupama-algo/LeetCode-Solutions/tree/master/0334-increasing-triplet-subsequence) |
@@ -559,6 +560,7 @@ My Coding Journey
 | [0198-house-robber](https://github.com/anupama-algo/LeetCode-Solutions/tree/main/0198-house-robber/) | Medium |
 | [0213-house-robber-ii](https://github.com/anupama-algo/LeetCode-Solutions/tree/master/0213-house-robber-ii) |
 | [0241-different-ways-to-add-parentheses](https://github.com/anupama-algo/LeetCode-Solutions/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
+| [0300-longest-increasing-subsequence](https://github.com/anupama-algo/LeetCode-Solutions/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0376-wiggle-subsequence](https://github.com/anupama-algo/LeetCode-Solutions/tree/main/0376-wiggle-subsequence/) | Medium |
 | [0392-is-subsequence](https://github.com/anupama-algo/LeetCode-Solutions/tree/main/0392-is-subsequence/) | Easy |
 | [0410-split-array-largest-sum](https://github.com/anupama-algo/LeetCode-Solutions/tree/main/0410-split-array-largest-sum/) | Hard |
@@ -595,6 +597,7 @@ My Coding Journey
 | [0268-missing-number](https://github.com/anupama-algo/LeetCode-Solutions/tree/main/0268-missing-number/) | Easy |
 | [0278-first-bad-version](https://github.com/anupama-algo/LeetCode-Solutions/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/anupama-algo/LeetCode-Solutions/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [0300-longest-increasing-subsequence](https://github.com/anupama-algo/LeetCode-Solutions/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0350-intersection-of-two-arrays-ii](https://github.com/anupama-algo/LeetCode-Solutions/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0367-valid-perfect-square](https://github.com/anupama-algo/LeetCode-Solutions/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/anupama-algo/LeetCode-Solutions/tree/main/0374-guess-number-higher-or-lower/) | Easy |
@@ -1408,6 +1411,7 @@ My Coding Journey
 ## Longest Increasing Subsequence
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0300-longest-increasing-subsequence](https://github.com/anupama-algo/LeetCode-Solutions/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0334-increasing-triplet-subsequence](https://github.com/anupama-algo/LeetCode-Solutions/tree/master/0334-increasing-triplet-subsequence) |
 ## Rolling Hash
 | Problem Name | Difficulty |
